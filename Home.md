@@ -1,0 +1,1 @@
+Hello hiring managers. This is a simple code repository to display some of my data analytics work. I have been working in analytics for over a decade and have been focused on hiring and geospatial analytics for most of that time. Would love the chance to talk and go over the code with you. Thanks for your time!
